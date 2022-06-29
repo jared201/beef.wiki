@@ -8,4 +8,4 @@ Forget it, it's not new and it's not normal. The next of half of 2022 and beyond
 
 ## Putting it all together
 
-Beef Template is not about "low-code" if that is the trend as of this writing. Beef template is about building something stable, fast and reliable where it will be almost painless for developers to integrate microservices, backend services using Kafka, Mulesoft, WebSockets etc. and to be able to ship faster to production
+Beef Template is not about "low-code" if that is the trend as of this writing. Beef template is about building something stable, fast and reliable where it will be almost painless for developers to integrate microservices, backend services using Kafka, Mulesoft, WebSockets, Salesforce etc. and to be able to ship faster to production
