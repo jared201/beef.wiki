@@ -7,3 +7,5 @@ To get started, play with the template little while to get the feel of how it is
 
 ## Proof of Work
 ...to be continued...
+
+  ![](https://www.paypal.com/en_PH/i/scr/pixel.gif)
