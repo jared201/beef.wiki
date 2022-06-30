@@ -1,1 +1,1 @@
-Hueburg Consulting Solutions, Inc.   ![](https://www.paypal.com/en_PH/i/scr/pixel.gif)
+``Hueburg Consulting Solutions, Inc. ``  [Help keep Beef Template accessible to All](https://www.paypal.com/donate/?hosted_button_id=U65REHAMPDNYQ)
