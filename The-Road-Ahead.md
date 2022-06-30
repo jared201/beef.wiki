@@ -8,4 +8,4 @@ To get started, play with the template little while to get the feel of how it is
 ## Proof of Work
 ...to be continued...
 
-  ![](https://www.paypal.com/en_PH/i/scr/pixel.gif)
+[We'd like to keep Beef Template Accessible to All](https://www.paypal.com/donate/?hosted_button_id=U65REHAMPDNYQ)  ![](https://www.paypal.com/en_PH/i/scr/pixel.gif)
