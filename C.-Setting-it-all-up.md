@@ -3,3 +3,7 @@ I started this project 16 months ago as UI template for future projects of our c
 
 ## "The Flow"
 Large cloud vendors, mainly, shadily-funded will shill "The Flow" as the holy grail of application development. It's a trap, fortunately a lot of smart people still know that it will hit a wall and will stop flowing. In order to avoid this disaster all you need is to start somewhere such cloning this repo
+
+``
+$ git clone https://github.com/jared201/beef.git
+``
