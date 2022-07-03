@@ -1,5 +1,5 @@
  ![Certified!](http://www.dataversity.net/wp-content/uploads/2013/11/certified-x300.jpg)
-For many developers and early adapters, getting started with Beef Template should be really easy. Just clone or fork the repo run
+For many developers and early adapters, getting started with Beef Template should be really easy. Just clone or fork the repo and run:
 
 `$ npm run serve`
 
