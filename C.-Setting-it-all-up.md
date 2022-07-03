@@ -7,3 +7,4 @@ Large cloud vendors, mainly, shadily-funded will shill "The Flow" as the holy gr
 ``
 $ git clone https://github.com/jared201/beef.git
 ``
+After cloning, so many possibilities can happen, pick a widget or a code sample from project directory, get your developers working on the user stories. I'm sorry, we should stop using the word "engineers" to reference our coders, it's a worn out record. Just get it done.
