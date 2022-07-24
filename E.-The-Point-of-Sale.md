@@ -9,3 +9,8 @@ It's like when you tap any menu from left something should happen on the right.
 
 ![Screen Shot 2022-07-24 at 10 09 29 PM](https://user-images.githubusercontent.com/4927433/180650929-67669f22-37f4-49a0-a3bf-d839618819b2.png)
 
+You can key in manually as well with on-screen keyboard!
+
+![Screen Shot 2022-07-24 at 10 13 28 PM](https://user-images.githubusercontent.com/4927433/180651086-b82bf300-21c4-4a5a-a543-0dc1aed8c2b3.png)
+
+
