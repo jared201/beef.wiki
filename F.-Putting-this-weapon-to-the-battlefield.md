@@ -1,0 +1,2 @@
+# First Real world project
+It seems most of the features of this project is complete and should be ready for prime time. One of the projects this will be commissioned is an equities market recommendation engine which is now running as [Alabang Venture Exchange Automated Quotation](https://alabangsx.com)
