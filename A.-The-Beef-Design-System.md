@@ -1,4 +1,4 @@
-# The Beef Template
+# The Beef Design System
 
 Second half of 2022, the opportunity to build another dashboard template [still] never goes out of style. However, it is safe to say that I have tried everything from Qt, Rust, SixytFPS and other cool stuff out there, I want something that is ready to rock and roll for almost every type of development work whether it's mobile, desktop, kiosks etc. 
 
